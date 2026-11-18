@@ -54,3 +54,7 @@ Published on Cloudflare Workers: **https://pg-bee-rush.register-c02.workers.dev/
 
 ## Attribution
 Art, music and game logic are original procedural work created for Bee Rush. Game Creator architecture/template and browser QA helper provenance is in `THIRD_PARTY.md`. Phaser and Vite retain their respective upstream licenses in npm packages.
+
+## Play more browser games
+
+Find this game and the rest of the collection at [Games to Procrastinate To](https://procrastinate.games/).
