@@ -24,6 +24,7 @@
   "dimension": "2D",
   "featured": false,
   "showSource": false,
+  "useCustomDomain": true,
   "startQuery": "",
   "mechanics": [
     "score-attack",
