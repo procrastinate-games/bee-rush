@@ -57,4 +57,4 @@ Art, music and game logic are original procedural work created for Bee Rush. Gam
 
 ## Play more browser games
 
-Find this game and the rest of the collection at [Games to Procrastinate To](https://procrastinate.games/).
+[Play Bee Rush](https://procrastinate.games/games/bee-rush/) and browse the rest of the collection at [Games to Procrastinate To](https://procrastinate.games/).
