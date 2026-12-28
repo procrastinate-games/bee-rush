@@ -14,7 +14,16 @@ node -e '
   const html = fs.readFileSync(file, "utf8");
   const css = fs.readFileSync("scripts/itch-compact.css", "utf8");
   if (html.split("</head>").length !== 2) throw new Error("Unexpected index.html");
-  fs.writeFileSync(file, html.replace("</head>", () => `<style>\n${css}</style>\n</head>`));
+  if (html.split("</body>").length !== 2) throw new Error("Unexpected index.html");
+  // The player has just pressed "Run game", so browsers usually allow music at once.
+  // If not, the first key or touch starts it, as before.
+  const music = `<script>addEventListener("load", () => window.__AUDIO__?.init())</script>`;
+  fs.writeFileSync(
+    file,
+    html
+      .replace("</head>", () => `<style>\n${css}</style>\n</head>`)
+      .replace("</body>", () => `${music}\n</body>`),
+  );
 ' "$out/game/index.html"
 { echo "Bee Rush uses Phaser 3.90.0 (https://github.com/phaserjs/phaser):"; echo; cat node_modules/phaser/LICENSE.md; } > "$out/game/LICENSES.txt"
 (cd "$out/game" && zip -qrXD ../bee-rush-itch.zip . -x '.*')

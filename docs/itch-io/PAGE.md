@@ -32,7 +32,7 @@ The owner creates the account, fills in the form and publishes. itch.io blocks a
 | Community | Comments |
 | Visibility | Draft first, Public after the owner's check |
 
-"Click to launch" matters: the round starts as soon as the game loads.
+"Click to launch" matters: the round starts as soon as the game loads. It also lets the music start at once: the itch.io build turns it on after loading, and if the browser refuses, the first key or touch does it.
 
 ## Description
 
