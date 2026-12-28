@@ -51,7 +51,7 @@ You are a bee with sixty seconds and a garden full of flowers. Fly from bloom to
 - Mouse or touch: press and drag anywhere in the garden, release to brake.
 - Press Space or "Fly again" for another round.
 
-More free games: https://procrastinate.games/
+More free games: https://procrastinate.games/?utm_source=itch&utm_campaign=bee-rush
 
 ## Generative AI answer
 
@@ -63,4 +63,4 @@ The ZIP was unpacked in a nested folder and run inside a frame, in headless Chro
 
 ## Measuring
 
-Use itch.io's own views and plays. Visits to the site appear in Cloudflare Web Analytics with `itch.io` (or `itch.zone`) as the referrer, for visitors without an ad blocker. The itch.io copy is not included in the site's own play counts.
+Use itch.io's own views and plays (`https://itch.io/game/summary/5801076`). Visits to the site appear in Cloudflare Web Analytics with `itch.io` (or `itch.zone`) as the referrer for visitors without an ad blocker, and in our own cookie-free D1 `referral_count` table (`source = 'itch'`, `campaign = 'bee-rush'`) for all visitors including ad-blocker users. The itch.io copy is not included in the site's own play counts.
