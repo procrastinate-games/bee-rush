@@ -51,9 +51,9 @@ You are a bee with sixty seconds and a garden full of flowers. Fly from bloom to
 - Mouse or touch: press and drag anywhere in the garden, release to brake.
 - Press Space or "Fly again" for another round.
 
-Made with AI tools: code, art, sound and text.
-
 More free games: https://procrastinate.games/
+
+Made with the help of AI tools.
 
 ## Generative AI answer
 
