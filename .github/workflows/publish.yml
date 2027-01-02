@@ -7,8 +7,11 @@ permissions:
   contents: read
 jobs:
   publish:
-    uses: procrastinate-games/game-publisher/.github/workflows/publish.yml@v8
+    uses: procrastinate-games/game-publisher/.github/workflows/publish.yml@v9
     secrets: inherit
     with:
       test-command: npm run test:unit
       post-build-command: npm run test:browser
+      itch-game: bee-rush
+      itch-build-command: sh scripts/build-itch.sh
+      itch-dir: work/itch-io/game

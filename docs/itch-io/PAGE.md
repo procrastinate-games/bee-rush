@@ -5,7 +5,7 @@ The owner creates the account, fills in the form and publishes. itch.io blocks a
 
 ## Files
 
-- Game: run `scripts/build-itch.sh`, then upload `work/itch-io/bee-rush-itch.zip` (about 0.4 MB, not in Git).
+- Game: since 2 January 2027 a push to `main` updates it together with the portal (`itch-game` in `.github/workflows/publish.yml`). Do not upload ZIPs by hand.
 - Cover: `docs/itch-io/cover-630x500.png`.
 - Screenshots: `docs/itch-io/screenshot-1.png` to `screenshot-3.png`, and `screenshot-4-phone.png`.
 
